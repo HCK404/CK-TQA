@@ -82,21 +82,21 @@ Tác giả: HOÀNG CAO KHÁNH
       "id": "CF",
       "name": "Đánh cốt cao độ mặt đứng tự động",
       "command": "CF",
-      "version": "2026.09.05",
+      "version": "2026.11.24",
       "full_desc": "Tiện ích đánh ký hiệu cao độ tự động trên mặt đứng và mặt cắt. Tự động nhận diện Block thuộc tính (Attribute) hoặc Text cao độ mẫu, tự động tính toán giá trị cao độ Y so với mốc ±0.000 và định dạng chuẩn (±0.000, +2.400, -1.200).",
       "usage": "Gõ CF -> Space để lấy block mặc định / Chọn đối tượng ký hiệu cao độ mẫu -> Pick các điểm cần đặt cao độ trên bản vẽ. Phím tắt phụ: [V] Dóng cốt cao độ hàng loạt, [O] Đổi điểm gốc ±0.000, [N] Chọn lại mẫu mới.",
       "file_name": "CF.fas",
-      "file_id": "1aURflPPPjTNxSQZu3uvmzPC0OXcBsUYX",
-    "download_url": "https://drive.google.com/uc?export=download&id=1aURflPPPjTNxSQZu3uvmzPC0OXcBsUYX"
+      "file_id": "1cEYPAsjlHZ9lpNBW2OuHWZ2p5jkhojeN",
+    "download_url": "https://drive.google.com/uc?export=download&id=1cEYPAsjlHZ9lpNBW2OuHWZ2p5jkhojeN"
   },
     {
       	"id": "DIM",
       	"name": "Auto-Dim & Dimension Tools",
   	"command": "D",
-	"update": "Điều chỉnh lệnh D2 (bổ sung tính năng tự dóng các dim được chọn về thẳng 1 lớp; Bổ sung lệnh DF(dimlfac) chia tỉ lệ dim trực tiếp",
-	"version": "2026.11.20",
-    "full_desc": "Tăng tốc Dimension. Hỗ trợ sử dụng tăng tốc dim bản vẽ hỗ trợ đầy đủ các tính năng dim cơ bản, kết hợp với lisp SA (điều chỉnh tỉ lệ bản vẽ để được kết quả tốt nhất) ).",
-  	"usage": "[D] Dim thẳng X&Y & [DAL] Dim chéo.[D1] Gộp dim. [D2] Dim liên tục. [DA] Chỉnh khoảng cách dim. [DB] Tạo dim tổng. [DH] Bật tắt bắt điểm dim Hatch. [DO] Bật tắt căn chỉnh khoảng cách lớp dim. [DV] Dim nhanh. [DS] Chia dim (chia bậc). [DI] Link dim với text/dim #. [CD] Cắt dim. [DF] Chỉnh tỉ lệ dim.",
+	"update": "Bổ sung tính năng tự động nhận diện tỉ lệ dim theo khung tên bản vẽ. Điều chỉnh lệnh D2 (bổ sung tính năng tự dóng các dim được chọn về thẳng 1 lớp; Bổ sung lệnh DF(dimlfac) chia tỉ lệ dim trực tiếp",
+	"version": "2026.11.24",
+    "full_desc": "Tăng tốc Dimension. Hỗ trợ sử dụng tăng tốc dim bản vẽ hỗ trợ đầy đủ các tính năng dim cơ bản. Tính năng nhận diện tỉ lệ bản vẽ thông minh tự động thay đổ Dim theo khung tên bản vẽ và scale Dimlfac theo Size block. ).",
+  	"usage": "[D] Dim thẳng X&Y & [DAL] Dim chéo.[D1] Gộp dim. [D2] Dim liên tục. [DA] Chỉnh khoảng cách dim. [DB] Tạo dim tổng. [DH] Bật tắt bắt điểm dim Hatch. [DO] Bật tắt căn chỉnh khoảng cách lớp dim. [DV] Dim nhanh. [DS] Chia dim (chia bậc). [DI] Link dim với text/dim #. [CD] Cắt dim. [DF] Chỉnh tỉ lệ dim. [DK] Bật tắt auto tỉ lệ DIM",
 	"file_name": "Dim.fas",
       	 "file_id": "1VUSjfL0WBjWFMqPO7tpwHOsnMbKKDpm0",
   "download_url": "https://drive.google.com/uc?export=download&id=1VUSjfL0WBjWFMqPO7tpwHOsnMbKKDpm0"

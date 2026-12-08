@@ -9,7 +9,18 @@ Tác giả: HOÀNG CAO KHÁNH
   "total_items": 4,
 	"core_version": "7.5",
   "items": [
-    {
+{
+  "id": "Quản lý tỉ lệ Dimstyle - Tỉ lệ bản vẽ",
+  "name": "SA",
+  "command": "SA",
+  "version": "2026.12.01",
+  "full_desc": "Chương trình quản lý tỉ lệ bản vẽ tiêu chuẩn AIA/ISO trong AutoCAD (lệnh SA, phiên bản 4.5). Hỗ trợ chuẩn hóa TextStyle Arial, tự động tạo và gán DimStyle D<Scale> (Arrow size = 0.75, DIMLFAC = 1), điều chỉnh kích thước Text/MText, tỉ lệ Hatch, scale các Block, điều chỉnh LinetypeScale cho nét đứt, sắp xếp lại các lớp Dimension.",
+  "usage": "Nhập lệnh SA để mở hộp thoại DCL quản lý tỉ lệ. Chọn tỉ lệ mong muốn từ danh sách (hoặc thêm tỉ lệ mới), thiết lập các Layer Block Scale, sau đó quét chọn các đối tượng trên bản vẽ để quy chuẩn về tỉ lệ đã chọn.",
+  "file_name": "SA.fas",
+  "file_id": "1wibd4ZyWl2YXV-KvjGIPX1fUoL0hybrN",
+  "download_url": "https://drive.google.com/uc?export=download&id=1wibd4ZyWl2YXV-KvjGIPX1fUoL0hybrN"
+},
+	  {
       "id": "TQA",
       "name": "Dựng Module Tủ Áo & Modul cửa nhôm kính ...",
       "command": "TQA",
@@ -77,7 +88,7 @@ Tác giả: HOÀNG CAO KHÁNH
       "file_name": "TCT.fas",
     "file_id": "1v_qe5IAgnqFczxCYj_r_Lt4BwLvLARl-",
   "download_url": "https://drive.google.com/uc?export=download&id=1v_qe5IAgnqFczxCYj_r_Lt4BwLvLARl-"
-}  
+},  
     {
       "id": "CF",
       "name": "Đánh cốt cao độ mặt đứng tự động",
@@ -101,6 +112,17 @@ Tác giả: HOÀNG CAO KHÁNH
       	 "file_id": "1VUSjfL0WBjWFMqPO7tpwHOsnMbKKDpm0",
   "download_url": "https://drive.google.com/uc?export=download&id=1VUSjfL0WBjWFMqPO7tpwHOsnMbKKDpm0"
 },
+	  {
+  "id": "Ghi chú S1>S6",
+  "name": "Ghi chú trích chi tiết bản vẽ",
+  "command": "LL",
+  "version": "2026.12.04",
+  "full_desc": "Chương trình hỗ trợ vẽ đường trích dẫn ghi chú (Leader/MText) và khung chi tiết (Hình chữ nhật bo góc hoặc Đường tròn nét ẩn) trong AutoCAD. Hỗ trợ nhiều kiểu đầu mũi tên (_Dot, Arrow, _ArchTick).",
+  "usage": "Nhập lệnh LL (hoặc L1-L4) để vẽ đường trích dẫn kèm Text. Nhập lệnh S1-S6 để chèn trích dẫn.",
+  "file_name": "LL.fas",
+  "file_id": "1IxEAcSs3S-dNVtyP_RT8VwxPf4UjKGdy",
+  "download_url": "https://drive.google.com/uc?export=download&id=1IxEAcSs3S-dNVtyP_RT8VwxPf4UjKGdy"
+},
      {
   "id": "BV",
   "name": "Thống Kê bản vẽ & Thống kê block & Thống kê ATT block",
@@ -116,7 +138,7 @@ Tác giả: HOÀNG CAO KHÁNH
 },
 	  {
   "id": "Copy",
-  "name": "Smart Copy & Auto Increment Text / Block ATT / Refedit",
+  "name": "Đánh STT bản vẽ và tăng dần text",
   "command": "123",
   "update": "Điều chỉnh lại phương pháp copy & đánh số thứ tự bản vẽ",
   "version": "2026.12.03",
@@ -125,7 +147,30 @@ Tác giả: HOÀNG CAO KHÁNH
   "file_name": "123.LSP",
   "file_id": "1Y1huZgR5zA068othWnwcCIwxdKPO7R1o",
   "download_url": "https://drive.google.com/uc?export=download&id=1XkqY4TeY56nrYlOxGkmK04D4cLjsdQGe"
-},{
+},
+	  {
+  "id": "Tạo và đổi tên block nhanh",
+  "name": "BB|CB|BN",
+  "command": "BB",
+  "version": "2026.11.03",
+  "full_desc": "Bộ công cụ quản lý Block nhanh cho (v1.1). Tạo nhanh Block. Đổi tên block nhanh tránh bị trùng tên theo thời gian. Đổi điểm gốc của Block.",
+  "usage": "Nhập BB để tạo nhanh Block từ các đối tượng chọn. Nhập CB để mở hộp thoại đổi tên Block. Nhập BN để pick chọn lại điểm chèn Base Point mới cho Block.",
+  "file_name": "BB.fas",
+  "file_id": "1R0i3RnHAUM2DxwhHFUczHSVvfCbWa4M2",
+  "download_url": "https://drive.google.com/uc?export=download&id=1R0i3RnHAUM2DxwhHFUczHSVvfCbWa4M2"
+},
+{
+  "id": "Liên kết 2 chiều text (CÓ THỂ THAY THẾ CHO LỆNH FIELD (FB)- Căn chỉnh cơ bản cho text & QLeader",
+  "name": "TC",
+  "command": "TC",
+  "version": "2026.12.01",
+  "full_desc": "Chương trình quản lý Text & liên kết 2 chiều (Reactor). Tự động đồng bộ nội dung giữa các Text/MText/Attribute liên kết với nhau. Cung cấp bộ lệnh T1-T4 giúp dóng lề (trái, giữa, phải, trên) và điều chỉnh dãn dài leader/khung chi tiết.",
+  "usage": "Nhập lệnh TC, chọn đối tượng nguồn (Text, ATT hoặc Dim), sau đó chọn các đối tượng đích để tạo liên kết 2 chiều. Nhập TCU để khôi phục reactor liên kết, TCX để gỡ bỏ liên kết. Nhập T1, T2, T3, T4 để dóng hàng đối tượng.",
+  "file_name": "TC.fas",
+  "file_id": "1iLMXkTgapPqnbM84oRQVVXbQGFctEyvO",
+  "download_url": "https://drive.google.com/uc?export=download&id=1iLMXkTgapPqnbM84oRQVVXbQGFctEyvO"
+},
+{
       "id": "TS",
       "name": "Đổi tỉ lệ kiểu đường (Linetype Scale) cả trong Block",
       "command": "TS",
@@ -135,7 +180,7 @@ Tác giả: HOÀNG CAO KHÁNH
       "file_name": "TS.fas",
       "file_id": "1hAL0SLLIBY9g7VaIWLtEP2RMqAZ1Dgrb",
     "download_url": "https://drive.google.com/uc?export=download&id=1gJetcZrDDvPwCzUHQkipIiIAWJ5X-T1l"
-  }
+  },
     {
       "id": "CM",
       "name": "Gộp nhanh Layer, DimStyle, TextStyle hàng loạt",

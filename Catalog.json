@@ -162,7 +162,7 @@ Gõ BV > Pick hoặc quét chọn nhiều block cần thống kê các block > S
 },
 {
   "id": "Liên kết 2 chiều text (CÓ THỂ THAY THẾ CHO LỆNH FIELD (FB)- Căn chỉnh cơ bản cho text & QLeader",
-  "name": "TC",
+  "name": "Copytext | Liên kết 2 chiều text | Căn chỉnh cơ bản cho text & QLeader",
   "command": "TC",
   "version": "2026.12.01",
   "full_desc": "Chương trình quản lý Text & liên kết 2 chiều (Reactor). Tự động đồng bộ nội dung giữa các Text/MText/Attribute liên kết với nhau. Cung cấp bộ lệnh T1-T4 giúp dóng lề (trái, giữa, phải, trên) và điều chỉnh dãn dài leader/khung chi tiết.",

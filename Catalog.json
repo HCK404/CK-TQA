@@ -146,8 +146,8 @@ Gõ BV > Pick hoặc quét chọn nhiều block cần thống kê các block > S
   "full_desc": "Chương trình hỗ trợ sao chép thông minh và tự động tăng dần văn bản (Text, MText, Attribute) hoặc khối thuộc tính (Block ATT)",
   "usage": "Gõ 123. Pick chọn điểm gốc và các điểm đặt bản sao để tự động tăng số/chữ. Gõ Gõ 123 -> Q để lựa chọn đổi text hàng loạt (đánh STT bản vẽ). Nhập 123S hoặc nhấn 'S' trong khi chạy lệnh để mở bảng Setting thay đổi bước tăng.",
   "file_name": "123.LSP",
-  "file_id": "1Y1huZgR5zA068othWnwcCIwxdKPO7R1o",
-  "download_url": "https://drive.google.com/uc?export=download&id=1XkqY4TeY56nrYlOxGkmK04D4cLjsdQGe"
+  "file_id": "19EZZV2TrBgizCGHDHOyl86YzRyYGIm-G",
+  "download_url": "https://drive.google.com/uc?export=download&id=19EZZV2TrBgizCGHDHOyl86YzRyYGIm-G" 
 },
 	  {
   "id": "Tạo và đổi tên block nhanh",

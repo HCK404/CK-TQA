@@ -127,12 +127,13 @@ Tác giả: HOÀNG CAO KHÁNH
   "id": "BV",
   "name": "Thống Kê bản vẽ & Thống kê block & Thống kê ATT block",
   "command": "BV",
-  "update": "Bổ sung tính năng tự động nhận diện Block khung tên thông minh. Xóa tính năng đánh STT bản vẽ (Hãy sử dụng lisp 123 để thay thế); Bổ sung thống kê SL block & thống kê thông tin Block ATT.",
+  "update": "Bổ sung lại tính năng đánh STT bản vẽ (nhận diện nhanh giảm thao tác click)",
   "version": "2026.12.11",
   "full_desc": "Lisp hỗ trợ tạo bảng danh mục & thống kê block",
   "usage": "Gõ BV > Pick vào 1 Block (tự động nhận diện khung tên nếu không nhận diện được sử dụng S để mở bảng thêm block khung tên vào bộ nhớ) > Quét vùng cần thống kê > Pick điểm đặt bảng.
-	 Gõ BV > Pick hoặc quét chọn 1 Block ATT cần thống kê thông tin > Space Kết thúc lựa chọn để đặt > Pick điểm đặt bảng.
-Gõ BV > Pick hoặc quét chọn nhiều block cần thống kê các block > Space để chốt mẫu > Quét vùng cần thống kê (hoặc nhấn Space lấy toàn bản vẽ) > Pick điểm đặt bảng.",
+Gõ BV > Pick hoặc quét chọn 1 Block ATT cần thống kê thông tin > Space Kết thúc lựa chọn để đặt > Pick điểm đặt bảng.
+Gõ BV > Pick hoặc quét chọn nhiều block cần thống kê các block > Space để chốt mẫu > Quét vùng cần thống kê (hoặc nhấn Space lấy toàn bản vẽ) > Pick điểm đặt bảng.
+Gõ BV > Pick Text hoặc ATT trong Block Khung sẽ chuyển sang chế độ đánh STT bản vẽ.",
   "file_name": "BV.fas",
   "file_id": "19EZZV2TrBgizCGHDHOyl86YzRyYGIm-G",
   "download_url": "https://drive.google.com/uc?export=download&id=19EZZV2TrBgizCGHDHOyl86YzRyYGIm-G"

@@ -128,7 +128,7 @@ Tác giả: HOÀNG CAO KHÁNH
   "name": "Thống Kê bản vẽ & Thống kê block & Thống kê ATT block",
   "command": "BV",
   "update": "Bổ sung lại tính năng đánh STT bản vẽ (nhận diện nhanh giảm thao tác click)",
-  "version": "2026.12.11",
+  "version": "2026.12.12",
   "full_desc": "Lisp hỗ trợ tạo bảng danh mục & thống kê block",
   "usage": "Gõ BV > Pick vào 1 Block (tự động nhận diện khung tên nếu không nhận diện được sử dụng S để mở bảng thêm block khung tên vào bộ nhớ) > Quét vùng cần thống kê > Pick điểm đặt bảng.
 Gõ BV > Pick hoặc quét chọn 1 Block ATT cần thống kê thông tin > Space Kết thúc lựa chọn để đặt > Pick điểm đặt bảng.

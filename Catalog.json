@@ -1,14 +1,15 @@
 Tác giả: HOÀNG CAO KHÁNH 
 {
-  "store_name": "CK Lisp Hub & Store",
-  "version": "2026.10.14",
+	"store_name": "CK Lisp Hub & Store",
+	"version": "2026.10.14",
 	"update": "Cập nhật thông báo cập nhật",
-  "author": "Hoàng Cao Khánh / CK Team",
-  "folder_id": "17X7S7bkLeFdpt8JXIjOmyTk9sh_-08Um",
-  "updated_at": "2026",
-  "total_items": 4,
-	"core_version": "7.5",
-  "items": [
+  	"author": "Hoàng Cao Khánh / CK Team",
+  	"folder_id": "17X7S7bkLeFdpt8JXIjOmyTk9sh_-08Um",
+  	"updated_at": "2026",
+ 	"total_items": 4,
+	"core_version": "8.08",
+	"block_version": "1.0",
+	"items": [
 {
   "id": "Quản lý tỉ lệ Dimstyle - Tỉ lệ bản vẽ",
   "name": "Quản lý tỉ lệ Dimstyle - Tỉ lệ bản vẽ",

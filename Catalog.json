@@ -117,13 +117,13 @@ Tác giả: HOÀNG CAO KHÁNH
   "id": "Ghi chú S1>S6",
   "name": "Ghi chú trích chi tiết bản vẽ",
   "update": "Bổ sung tính năng nhận diện tỉ lệ bản vẽ trong khung tên",
-  "command": "LL/S1",
-  "version": "2026.12.11",
+  "command": "S1",
+  "version": "2026.12.12",
   "full_desc": "Chương trình hỗ trợ vẽ đường trích dẫn ghi chú (Leader/MText) và khung chi tiết (Hình chữ nhật bo góc hoặc Đường tròn nét ẩn) trong AutoCAD. Hỗ trợ nhiều kiểu đầu mũi tên (_Dot, Arrow, _ArchTick).",
-  "usage": "Nhập lệnh LL (hoặc L1-L4) để vẽ đường trích dẫn kèm Text. Nhập lệnh S1-S6 để chèn trích dẫn.",
-  "file_name": "LL.fas",
-  "file_id": "1IxEAcSs3S-dNVtyP_RT8VwxPf4UjKGdy",
-  "download_url": "https://drive.google.com/uc?export=download&id=1IxEAcSs3S-dNVtyP_RT8VwxPf4UjKGdy"
+  "usage": "Nhập lệnh S1 (gõ 1>4 để chọn Arrow) để vẽ đường trích dẫn kèm Text. Nhập lệnh S1-S6 để chèn trích dẫn.",
+  "file_name": "S1.fas",
+  "file_id": "1h_SHIFZr2BvWQ8G1zALMkF7vdDmT570e",
+  "download_url": "https://drive.google.com/uc?export=download&id=1h_SHIFZr2BvWQ8G1zALMkF7vdDmT570e"
 },
      {
   "id": "BV",
